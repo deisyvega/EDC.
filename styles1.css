@@ -1,0 +1,22 @@
+html {
+  background-image: linear-gradient(purple, pink, yellow);
+}
+body {
+  font-family: outfit;
+  margin: 0;
+  padding: 0;
+}
+header {
+  text-align: center;
+}
+#p1 {
+  border-style: outset;
+}
+glow-text {
+  color: white;
+  text-shadow: 0 0 5px #fff, 0 0 10px #ff00de, 0 0 15px #ff00de;
+}
+h3 {
+  color: white;
+  text-shadow: 0 0 5px #fff, 0 0 10px #ff00de, 0 0 15px #ff00de;
+}
